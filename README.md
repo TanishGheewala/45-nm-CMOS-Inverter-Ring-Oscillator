@@ -6,7 +6,7 @@ At 1.0 V, the inverter’s extracted resistance and capacitance increased fan-ou
 
 ## Simulation results
 
-| Spectre measurement | Schematic | With inverter RC | Change |
+| Spectre Measurement | Schematic | With Inverter RC | Change |
 | :--- | ---: | ---: | ---: |
 | Inverter propagation delay (FO4) | 14.71 ps | 21.67 ps | +47.3% |
 | Output rise time (10–90%) | 29.43 ps | 42.82 ps | +45.5% |
